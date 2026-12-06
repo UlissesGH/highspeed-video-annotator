@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Program outputs
+output/
+videos/
+figures/
+*_overlay.mp4
+*_overlay_times.csv
+parameters.json
+
+# Camera recordings and proprietary SDKs (not part of the repository)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.dll
+*.lib
+sdk/
+SDK/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

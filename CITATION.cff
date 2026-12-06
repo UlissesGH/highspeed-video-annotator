@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "High-Speed Video Annotator"
+version: 1.0.0
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/UlissesGH/highspeed-video-annotator"
+url: "https://ulissesgh.github.io/en/programs/highspeed-video-annotator.html"
+type: software
+authors:
+  - family-names: "Gutiérrez-Hernández"
+    given-names: "Ulisses J."
+    affiliation: "Facultad de Ciencias, UNAM"
+keywords:
+  - high-speed imaging
+  - video annotation
+  - time stamp
+  - scale bar
+  - Chronos 1.4
+abstract: >-
+  Batch annotation of high-speed camera videos with the real time of each
+  frame, t = (i - i0)/f, and a scale bar. Graphical interface (English and
+  Spanish) and command line. Optional capture frame-rate detection for the
+  Kron Technologies Chronos 1.4.

@@ -1,0 +1,6 @@
+numpy>=1.21
+opencv-python>=4.5      # or opencv-python-headless on a server without display
+Pillow>=9.2
+# Optional: ffprobe (part of FFmpeg, https://ffmpeg.org) for the Chronos 1.4
+# detection; OpenCV is used when it is not installed.
+# Tests: pytest
